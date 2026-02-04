@@ -1,0 +1,28 @@
+#EXTM3U refresh="3600" x-tvg-url="https://warningfm.github.io/x1/epg/guide.xml.gz,https://www.open-epg.com/files/philippines1.xml.gz,https://www.open-epg.com/files/philippines2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz,https://epg.pw/xmltv/epg_PH.xml,https://i.mjh.nz/PlutoTV/all.xml"
+
+# Collected by MISWATV
+
+#EXTINF:-1 tvg-id="A2Z.ph" tvg-name="A2Z" tvg-logo="https://i.imgur.com/ftwsljN.png" group-title="Cignal",A2Z
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f703e4c8ec9041eeb5028ab4248fa094:c22f2162e176eee6273a5d0b68d19530
+https://qp-pldt-live-bpk-02-prod.akamaized.net/bpk-tv/cg_a2z/default/index.mpd
+
+#EXTINF:-1 tvg-id="ABC.Australia" tvg-name="ABC Australia" tvg-logo="https://i.imgur.com/SHwfqzO.png" group-title="Cignal",ABC Australia
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=389497f9f8584a57b234e27e430e04b7:3b85594c7f88604adf004e45c03511c0
+https://qp-pldt-live-bpk-02-prod.akamaized.net/bpk-tv/abc_aus/default/index.mpd
+
+#EXTINF:-1 tvg-id="AlJazeera" tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/52zEejy.png" group-title="Cignal",Al Jazeera
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7f3d900a04d84492b31fe9f79ac614e3:d33ff14f50beac42969385583294b8f2
+https://qp-pldt-live-bpk-01-prod.akamaized.net/bpk-tv/dr_aljazeera/default/index.mpd
+
+#EXTINF:-1 tvg-id="AnimalPlanet.Asia" tvg-name="Animal Planet" tvg-logo="https://i.imgur.com/SkpFpW4.png" group-title="Cignal",Animal Planet
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=436b69f987924fcbbc06d40a69c2799a:c63d5b0d7e52335b61aeba4f6537d54d
+https://qp-pldt-live-bpk-01-prod.akamaized.net/bpk-tv/cg_animal_planet_sd/default/index.mpd
+
+#EXTINF:-1 tvg-id="CartoonNetwork.Asia" tvg-name="Cartoon Network HD" tvg-logo="https://i.imgur.com/FMGTxWc.png" group-title="Cignal",Cartoon Network HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a2d1f552ff9541558b3296b5a932136b:cdd48fa884dc0c3a3f85aeebca13d444
+https://qp-pldt-live-bpk-02-prod.akamaized.net/bpk-tv/cartoonnetworkhd/default/index.mpd
